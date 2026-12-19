@@ -146,34 +146,14 @@ Estos datos incluyen:
 
 Usuarios disponibles:
 
-| Tipo de usuario | Correo electrónico |
-|---|---|
-| Propietario | propietario@gmail.com |
-| Cliente | cliente@gmail.com |
+| Tipo de usuario | Correo electrónico | Contraseñas |
+|---|---|---|
+| Propietario | propietario@gmail.com | Contraseña123. |
+| Cliente | cliente@gmail.com | Contraseña123. |
 
 Las contraseñas de demostración se facilitan junto con las instrucciones de acceso.
 
-## 7. Comprobar el estado de los servicios
-
-Para comprobar que los contenedores están funcionando:
-
-```bash
-docker compose ps
-```
-
-Para consultar los registros del backend:
-
-```bash
-docker compose logs -f backend
-```
-
-Para consultar los registros de cualquier otro servicio:
-
-```bash
-docker compose logs -f
-```
-
-## 8. Detener la aplicación
+## 7. Detener la aplicación
 
 Para detener los servicios:
 
@@ -188,21 +168,7 @@ Para volver a iniciar la aplicación:
 ```bash
 docker compose up -d
 ```
-
-### Reiniciar la base de datos de demostración
-
-El archivo SQL se importa únicamente cuando PostgreSQL inicializa un volumen de datos vacío.
-
-Si se desea volver a cargar la base de datos de demostración desde cero, se pueden eliminar los contenedores y los volúmenes:
-
-```bash
-docker compose down -v
-docker compose up -d
-```
-
-**Advertencia:** el comando `docker compose down -v` elimina los datos persistentes de PostgreSQL y Kafka de este despliegue. Cualquier dato creado durante el uso de la aplicación se perderá.
-
-## 9. Tecnologías utilizadas
+## 8. Tecnologías utilizadas
 
 - **Frontend:** React.
 - **Backend:** Java y Spring Boot.

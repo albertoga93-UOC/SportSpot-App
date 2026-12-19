@@ -151,8 +151,6 @@ Usuarios disponibles:
 | Propietario | propietario@gmail.com | Contraseña123. |
 | Cliente | cliente@gmail.com | Contraseña123. |
 
-Las contraseñas de demostración se facilitan junto con las instrucciones de acceso.
-
 ## 7. Detener la aplicación
 
 Para detener los servicios:

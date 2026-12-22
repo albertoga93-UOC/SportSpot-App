@@ -23,6 +23,7 @@ SET default_tablespace = '';
 
 SET default_table_access_method = heap;
 
+CREATE EXTENSION IF NOT EXISTS unaccent WITH SCHEMA public;
 --
 -- Name: address; Type: TABLE; Schema: public; Owner: -
 --
